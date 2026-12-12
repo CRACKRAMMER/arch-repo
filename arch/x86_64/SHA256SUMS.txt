@@ -1,0 +1,6 @@
+20890e0c7fa56f87e4c19f43cb7508c78ea6d0ea646eda2409f4bd047b2135aa  omnireader-2.1.0-4-x86_64.pkg.tar.zst
+005a781b5e070b860596a0485fcbe2814a49fa8dbd7b71fe721372adf7e76eee  omnivault-1.5.0-1-x86_64.pkg.tar.zst
+afccb8c26610ab0e1121265fc48e346726eccbf5e95550519a7dcd2d7e76e31b  prismlink-0.1.4-1-x86_64.pkg.tar.zst
+65f5c622dd03ebbc5feae08d48fc202549692bdab36d9aef4dab948f66b38c7b  prismlink-relay-0.1.4-1-x86_64.pkg.tar.zst
+b216dbdebb2f6649d377f13e980979accbbb52c29653ac0e28b481d5b9c8d620  prismray-1.2.1-1-x86_64.pkg.tar.zst
+9e368d473a2b626d20cc9c2b80a7a103827b2f33f821dc066b9e9c6204bf2c3d  prismray-server-1.2.1-1-x86_64.pkg.tar.zst
